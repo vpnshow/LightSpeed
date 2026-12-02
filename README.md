@@ -7,7 +7,7 @@
 > [!NOTE]
 > **30 秒看懂光速云**
 >
-> [访问官网](https://eoht.net/serve/airport/lightspeed) · [查看套餐与优惠](#lightspeed-vpn-plans) · [查看解锁与测速](#lightspeed-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> <a href="https://eoht.net/serve/airport/lightspeed" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠](#lightspeed-vpn-plans) · [查看解锁与测速](#lightspeed-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：轻量版年付 ¥99/年、59GB/月；可先按付款方式与实际用量选择。
 > - **服务方式**：提供机场订阅和客户端使用资料，月度套餐覆盖 110GB 至 900GB，另有 1TB 不限时流量包。
