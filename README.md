@@ -1,6 +1,6 @@
 <a id="lightspeed-vpn-review"></a>
 
-# 光速云(LightSpeed)VPN官网注册地址｜真实测速｜价格与套餐详解
+# 光速云机场（LightSpeed）VPN评测：官网入口、新人优惠与节点解锁
 
 [完整详情与最新套餐](https://eoht.net/serve/airport/lightspeed) · [机场仓库汇总](https://github.com/vpnshow/airport-summary)
 
@@ -9,12 +9,12 @@
 >
 > <a href="https://eoht.net/serve/airport/lightspeed" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠](#lightspeed-vpn-plans) · [查看解锁与测速](#lightspeed-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
-> - **入门方案**：轻量版年付 ¥99/年、59GB/月；可先按付款方式与实际用量选择。
+> - **入门方案**：轻量版年付 ¥99，59GB/月。按月购买可选极速版 ¥17/月，110GB/月。
 > - **服务方式**：提供机场订阅和客户端使用资料，月度套餐覆盖 110GB 至 900GB，另有 1TB 不限时流量包。
-> - **优惠与证据**：页面列有**新人 8 折码**，同时提供流媒体解锁和线路测速记录；需要更多流量或一次性方案时，可查看下方套餐与对应记录。
+> - **新人优惠**：新人首次使用 `AMM` 享 8 折，适用年付订单按表中年付价再打 8 折。
 >
 
-光速云（LightSpeed）提供机场订阅，常见叫法包括“LightSpeed VPN”“光速云梯子”和“光速云机场”。页面同时整理代理节点、客户端，以及月度和一次性流量方案，可先按付款方式与实际用量缩小选择范围。
+光速云（LightSpeed）提供按月重置的周期套餐及一次购买的 1TB 不限时流量包。常看视频或使用 AI 服务时，还可按地区查看下方的历史节点解锁结果。
 
 <a id="lightspeed-official-website"></a>
 
@@ -34,7 +34,7 @@
 
 - 页面列出的原生 IP 节点支持 **Netflix、Disney+、HBO Max、YouTube、Spotify、Hulu** 等流媒体；
 - 支持 **ChatGPT、Copilot、Gemini、TikTok** 等服务；
-- 订阅可导入 **Clash、Clash Meta、Sing-box、v2rayN、Shadowrocket**；
+- 订阅可导入 **Clash、Clash Meta、Sing-box、v2rayN、Shadowrocket**。拿到订阅地址后可[按设备查看客户端安装与订阅导入教程](https://eoht.net/serve/antiwall/summary)。
 - 多地区节点与多档流量方案适合按需求比较，实际线路质量可结合下方测速核对。
 
 <a id="lightspeed-vpn-plans"></a>
@@ -45,7 +45,7 @@
 >
 > - **新人首次8折优惠码**：`AMM`
 > - **新手建议**：轻度使用选**轻量版**，日常流媒体与 AI 工具推荐**量子版 / 无界版**。
-> - 年付**8**折/2年付**7**折/3年付**6**折，配合优惠码后的实时价格以结算页为准
+> - **周期优惠**：服务商列出的年付优惠为 8 折，2 年付为 7 折，3 年付为 6 折。购买适用年付套餐时，以表中年付标价为准，再使用新人码 `AMM` 打 8 折。
 >
 
 **支付方式** 支付宝 / 微信支付 / USDT
@@ -108,7 +108,7 @@
 
 页面列有新人首次 8 折码，并提供多个付款周期。优惠是否适用于目标套餐、能否和周期折扣同时使用，应以结算页的实时结果为准。
 
-想比较其他不限时流量方案，可查看[Sogo云](https://eoht.net/serve/airport/sogo)和[飞为(Firefly)](https://eoht.net/serve/airport/firefly)；还可继续阅读[套餐与价格汇总](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)、[流媒体观影指南](https://eoht.net/streaming/summary)、[AI 使用指南](https://eoht.net/ai/summary)及[客户端教程汇总](https://eoht.net/serve/antiwall/summary)。
+想比较其他不限时流量方案，可查看[Sogo云](https://eoht.net/serve/airport/sogo)和[飞为(Firefly)](https://eoht.net/serve/airport/firefly)；还可继续阅读[套餐与价格汇总](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)、[流媒体观影指南](https://eoht.net/streaming/summary)及[AI 使用指南](https://eoht.net/ai/summary)。
 
 [立即购买光速云套餐](https://eoht.net/serve/airport/lightspeed)
 
